@@ -8,7 +8,7 @@ Bienvenido a mi perfil de GitHub. Aquí encontrarás una colección de sistemas,
 
 ## 🛠️ Tecnologías y Herramientas
 
-- **Lenguajes de Programación:** PHP, JavaScript (ES6+), Python, C#, HTML5, CSS3.
+- **Lenguajes de Programación:** PHP, JavaScript (ES6+), Python, C#, Kotlin, HTML5, CSS3.
 - **Bases de Datos:** MySQL (Diseño, optimización y gestión).
 - **Frameworks y Librerías:** Bootstrap, jQuery, DataTables, TCPDF.
 - **Entornos y Herramientas:** Linux (Debian/Ubuntu Server), VirtualBox, Google Apps Script.
@@ -18,6 +18,7 @@ Bienvenido a mi perfil de GitHub. Aquí encontrarás una colección de sistemas,
 
 ## 🚀 Proyectos en GitHub
 
+- **[AudioLibrary](https://github.com/CarlosHQ91/AudioLibrary)** (`Kotlin` / `Jetpack Compose` / `Media3` / `Room`) — Reproductor personal de audiolibros locales para Android con detección de capítulos (M4B y multiarchivo), guardado automático de progreso, marcadores y *sleep timer*.
 - **[Sistema de Inventario](https://github.com/CarlosHQ91/Sistema-de-Inventario)** (`PHP` / `MySQL` / `Bootstrap 5`) — Sistema integral de control de inventario, almacenes, compras, punto de venta (POS), cierre de caja, devoluciones y reportes.
 - **[Sistema Supermercado POS](https://github.com/CarlosHQ91/Sistema-Supermercado-POS)** (`PHP`) — Sistema de punto de venta para supermercado.
 - **[DualSpace Display](https://github.com/CarlosHQ91/DualSpace-Display)** (`C#`) — Segundo monitor virtual completo, interactivo y acelerado por hardware, integrado en tiempo real dentro de tu pantalla física.
